@@ -1,0 +1,22 @@
+{
+  "seeds": [
+    42
+  ],
+  "checkpoints": [
+    "./checkpoints/best_model_seed42.pth"
+  ],
+  "model_name": "efficientnet_b3",
+  "image_size": 299,
+  "classes": [
+    "CNV",
+    "DME",
+    "DRUSEN",
+    "NORMAL"
+  ],
+  "thresholds": {
+    "CNV": 0.5,
+    "DME": 0.5,
+    "DRUSEN": 0.5,
+    "NORMAL": 0.5
+  }
+}

@@ -1,0 +1,67 @@
+======================================================================
+RETINAL OCT — DATA DEDUPLICATION AUDIT REPORT
+======================================================================
+
+SPLIT: TRAIN
+  Total images BEFORE deduplication: 83484
+  Total images AFTER  deduplication: 75902
+  Duplicates removed (within-split): 7582
+  Cross-split duplicates removed   : 595
+  Per-class breakdown:
+    CNV         before= 37205  after= 31393  removed=5812
+    DME         before= 11348  after= 10877  removed= 471
+    DRUSEN      before=  8616  after=  7595  removed=1021
+    NORMAL      before= 26315  after= 26037  removed= 278
+
+  Intra-split duplicates by class:
+    CNV: 5570 duplicate pairs
+    DME: 430 duplicate pairs
+    DRUSEN: 786 duplicate pairs
+    NORMAL: 201 duplicate pairs
+
+SPLIT: VAL
+  Total images BEFORE deduplication: 32
+  Total images AFTER  deduplication: 32
+  Duplicates removed (within-split): 0
+  Cross-split duplicates removed   : 0
+  Per-class breakdown:
+    CNV         before=     8  after=     8  removed=   0
+    DME         before=     8  after=     8  removed=   0
+    DRUSEN      before=     8  after=     8  removed=   0
+    NORMAL      before=     8  after=     8  removed=   0
+
+SPLIT: TEST
+  Total images BEFORE deduplication: 968
+  Total images AFTER  deduplication: 968
+  Duplicates removed (within-split): 0
+  Cross-split duplicates removed   : 0
+  Per-class breakdown:
+    CNV         before=   242  after=   242  removed=   0
+    DME         before=   242  after=   242  removed=   0
+    DRUSEN      before=   242  after=   242  removed=   0
+    NORMAL      before=   242  after=   242  removed=   0
+
+CROSS-SPLIT LEAKAGE REMOVED:
+  train: 595 images removed due to hash match in reference split
+  val: 0 images removed due to hash match in reference split
+  test: 0 images removed due to hash match in reference split
+
+Class distributions AFTER deduplication:
+
+  TRAIN
+    CNV         31393  ( 41.4%)
+    DME         10877  ( 14.3%)
+    DRUSEN       7595  ( 10.0%)
+    NORMAL      26037  ( 34.3%)
+
+  VAL
+    CNV             8  ( 25.0%)
+    DME             8  ( 25.0%)
+    DRUSEN          8  ( 25.0%)
+    NORMAL          8  ( 25.0%)
+
+  TEST
+    CNV           242  ( 25.0%)
+    DME           242  ( 25.0%)
+    DRUSEN        242  ( 25.0%)
+    NORMAL        242  ( 25.0%)
